@@ -68,6 +68,7 @@ export default defineConfig({
 						{ label: 'MC-AutoFish', link: '/mods/mcautofish/' },
 						{ label: 'ShopGuard', link: '/mods/shopguard/' },
 						{ label: 'ChatFaces', link: '/mods/chatfaces/' },
+						{ label: "Mumbo's Shulker Storage", link: '/mods/mjss/' },
 					],
 				},
 			],
