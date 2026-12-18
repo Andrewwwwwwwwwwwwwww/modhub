@@ -27,7 +27,7 @@ The cooldown is what decides how often the game *looks* at the crosshair, and wh
 
 The result is that a block you have just moved onto is used immediately, while a block you are still standing on keeps vanilla's timing exactly. Every block gets one interaction and never a repeat, which is both what makes a sweep feel continuous and what keeps the interaction rate looking like a player rather than an autoclicker.
 
-Nothing else changes. Interacting with entities, using other items, and any tool you have switched off all behave exactly as they always have.
+Nothing else changes. Interacting with entities, using other items, your offhand, and any tool you have switched off all behave exactly as they always have.
 
 ## Tools
 
