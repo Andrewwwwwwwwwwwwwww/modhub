@@ -7,8 +7,8 @@ A collection of decorative and functional carts you attach to a mob with a lead 
 
 ## Requirements
 
-- **Fabric** with Fabric API
-- Available for Minecraft **26.3**, **26.2** and **26.1.2**
+- **Fabric** with Fabric API and [Forge Config API Port](https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port)
+- Available for Minecraft **26.4.1**, **26.4**, **26.3**, **26.2** and **26.1.2**
 
 ## Download
 
@@ -35,5 +35,5 @@ UsefulCarts is released under the **MIT license**, with the original copyright r
 
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/usefulcarts)
 - [Modrinth](https://modrinth.com/mod/useful-carts)
-- [GitHub — 26.3 and 26.2](https://github.com/Andrewwwwwwwwwwwwwww/usefulcarts) (each on its own `mc26.x-usefulcarts-port` branch)
+- [GitHub — 26.4, 26.3 and 26.2](https://github.com/Andrewwwwwwwwwwwwwww/usefulcarts) (each on its own `mc26.x-usefulcarts-port` branch)
 - [GitHub — 26.1.2](https://github.com/Andrewwwwwwwwwwwwwww/usefulcarts-mc26.1.2)
